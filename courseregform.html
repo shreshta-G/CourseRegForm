@@ -1,0 +1,457 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <style>
+      body {
+        background-color: black;
+        color: white;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Course Registration Form</h1>
+
+    <form
+      action="https://www.amazon.in/"
+      autocomplete="on"
+      autocorrect="on"
+      autocaptialize="on"
+    >
+      <table cellpadding="10" cellspacing="5">
+        <tr>
+          <td>First Name</td>
+          <td>
+            <input type="text" placeholder="Ex: HARSHIT" required />
+          </td>
+        </tr>
+
+        <tr>
+          <td>Surname</td>
+          <td>
+            <input type="text" required />
+          </td>
+        </tr>
+
+        <tr>
+          <td>Mobile Number</td>
+          <td>
+            <input type="tel" required />
+          </td>
+        </tr>
+
+        <tr>
+          <td>Email</td>
+          <td>
+            <input type="email" placeholder="example@gmail.com" required />
+          </td>
+        </tr>
+
+        <tr>
+          <td>Password</td>
+          <td>
+            <input type="password" required />
+          </td>
+        </tr>
+
+        <tr>
+          <td>Confirm Password</td>
+          <td>
+            <input type="password" required />
+          </td>
+        </tr>
+
+        <tr>
+          <td>Date of Birth</td>
+          <td>
+            <input type="date" required />
+          </td>
+        </tr>
+
+        <tr>
+          <td>Age</td>
+          <td>
+            <input type="number" required />
+          </td>
+        </tr>
+
+        <tr>
+          <td>Gender</td>
+          <td>
+            <input type="radio" id="male" name="gender" value="male" />
+            <label for="male">MALE</label>
+
+            <input type="radio" id="female" name="gender" value="female" />
+            <label for="female">FEMALE</label>
+
+            <input type="radio" id="others" name="gender" value="others" />
+            <label for="others">OTHERS</label>
+          </td>
+        </tr>
+
+        <tr>
+          <td>Select Country</td>
+          <td>
+            <select name="country">
+              <option value="India">INDIA</option>
+              <option value="USA">USA</option>
+              <option value="China">CHINA</option>
+              <option value="Germany">GERMANY</option>
+            </select>
+          </td>
+        </tr>
+
+        <tr>
+          <td>Upload Picture</td>
+          <td>
+            <input type="file" required />
+          </td>
+        </tr>
+
+        <tr>
+          <td></td>
+          <td>
+            <button type="submit">APPLY</button>
+          </td>
+        </tr>
+      </table>
+      <br /><br />
+
+      <fieldset>
+        <legend>Course Details</legend>
+
+        <table cellpadding="5">
+          <tr>
+            <td>Select Course</td>
+            <td>
+              <select name="course">
+                <option value="">-- Select Course --</option>
+                <option value="java">Java Full Stack</option>
+                <option value="python">Python Full Stack</option>
+                <option value="web">Web Development</option>
+                <option value="data">Data Science</option>
+              </select>
+            </td>
+          </tr>
+
+          <tr>
+            <td>Delivery Mode</td>
+            <td>
+              <input type="checkbox" id="online" name="online" />
+              <label for="online">ONLINE</label>
+
+              <input type="checkbox" id="offline" name="offline" />
+              <label for="offline">OFFLINE</label>
+            </td>
+          </tr>
+
+          <tr>
+            <td>Comments</td>
+            <td>
+              <textarea
+                name="comments"
+                rows="4"
+                cols="40"
+                placeholder="Enter any additional comments..."
+              ></textarea>
+            </td>
+          </tr>
+        </table>
+      </fieldset>
+
+      <br /><br />
+
+      <fieldset>
+        <legend>Additional Input Types (For Teaching)</legend>
+
+        <table cellpadding="5">
+          <tr>
+            <td>Website URL</td>
+            <td>
+              <input
+                type="url"
+                name="website"
+                placeholder="https://example.com"
+                size="30"
+              />
+            </td>
+          </tr>
+
+          <tr>
+            <td>Search</td>
+            <td>
+              <input
+                type="search"
+                name="search"
+                placeholder="Search..."
+                size="30"
+              />
+            </td>
+          </tr>
+
+          <tr>
+            <td>Age (number)</td>
+            <td>
+              <input type="number" name="age2" value="25" />
+            </td>
+          </tr>
+
+          <tr>
+            <td>Experience Level (range)</td>
+            <td>
+              <input
+                type="range"
+                name="experience"
+                min="0"
+                max="10"
+                value="5"
+              />
+              0-10
+            </td>
+          </tr>
+
+          <tr>
+            <td>Preferred Time</td>
+            <td>
+              <input type="time" name="time" />
+            </td>
+          </tr>
+
+          <tr>
+            <td>Interview Date & Time</td>
+            <td>
+              <input type="datetime-local" name="interview" />
+            </td>
+          </tr>
+
+          <tr>
+            <td>Preferred Start Month</td>
+            <td>
+              <input type="month" name="month" />
+            </td>
+          </tr>
+
+          <tr>
+            <td>Preferred Week</td>
+            <td>
+              <input type="week" name="week" />
+            </td>
+          </tr>
+
+          <tr>
+            <td>Favorite Color</td>
+            <td>
+              <input type="color" name="color" value="#21618c" />
+            </td>
+          </tr>
+
+          <tr>
+            <td>Hidden Field</td>
+            <td>
+              <input type="hidden" name="form-id" value="COURSE-REG-2026" />
+              (hidden: form-id="COURSE-REG-2026")
+            </td>
+          </tr>
+
+          <tr>
+            <td>Primary Skill (datalist)</td>
+            <td>
+              <input
+                type="text"
+                name="skill"
+                list="skills"
+                placeholder="Type to search..."
+              />
+
+              <datalist id="skills">
+                <option value="Java"></option>
+                <option value="Python"></option>
+                <option value="HTML"></option>
+                <option value="CSS"></option>
+                <option value="JavaScript"></option>
+                <option value="SQL"></option>
+              </datalist>
+            </td>
+          </tr>
+
+          <tr>
+            <td>Specialization (optgroup)</td>
+            <td>
+              <select name="specialization">
+                <option value="">-- Select --</option>
+
+                <optgroup label="Development">
+                  <option value="frontend">Frontend Development</option>
+                  <option value="backend">Backend Development</option>
+                  <option value="fullstack">Full Stack Development</option>
+                </optgroup>
+
+                <optgroup label="Data">
+                  <option value="datascience">Data Science</option>
+                  <option value="analytics">Data Analytics</option>
+                  <option value="ml">Machine Learning</option>
+                </optgroup>
+              </select>
+            </td>
+          </tr>
+        </table>
+      </fieldset>
+      <tr>
+    <td>Hobbies (multiple select)</td>
+    <td>
+        <select name="hobbies" multiple size="4">
+            <option value="reading">Reading</option>
+            <option value="coding">Coding</option>
+            <option value="gaming">Gaming</option>
+            <option value="music">Music</option>
+        </select>
+        <br>
+        (Hold Ctrl/Cmd to select multiple)
+    </td>
+</tr>
+
+<tr>
+    <td>Documents (multiple files)</td>
+    <td>
+        <input type="file" name="documents" multiple>
+    </td>
+</tr>
+
+</table>
+</fieldset>
+
+<br><br>
+
+<fieldset>
+    <legend>Important Attributes Demo</legend>
+
+    <table cellpadding="5">
+
+        <tr>
+            <td>readonly</td>
+            <td>
+                <input type="text" value="Cannot edit this" readonly>
+            </td>
+        </tr>
+
+        <tr>
+            <td>disabled</td>
+            <td>
+                <input type="text" value="Disabled field" disabled>
+            </td>
+        </tr>
+
+        <tr>
+            <td>autofocus</td>
+            <td>
+                <input type="text"
+                       placeholder="Gets focus on page load"
+                       autofocus>
+            </td>
+        </tr>
+
+        <tr>
+            <td>pattern (letters only)</td>
+            <td>
+                <input type="text"
+                       pattern="[A-Za-z]+"
+                       title="Only letters allowed"
+                       placeholder="Only A-Z">
+            </td>
+        </tr>
+
+    </table>
+</fieldset>
+
+<br><br>
+
+<fieldset>
+    <legend>Output Elements</legend>
+
+    <table cellpadding="5">
+
+        <tr>
+            <td>output</td>
+            <td>
+                <output>Result appears here</output>
+            </td>
+        </tr>
+
+        <tr>
+            <td>progress (70%)</td>
+            <td>
+                <progress value="70" max="100"></progress>
+            </td>
+        </tr>
+
+        <tr>
+            <td>meter (60%)</td>
+            <td>
+                <meter value="0.6" min="0" max="1"></meter>
+            </td>
+        </tr>
+
+    </table>
+</fieldset>
+<br><br>
+
+<fieldset>
+    <legend>Button Types</legend>
+
+    <table cellpadding="5">
+
+        <tr>
+            <td>input type="submit"</td>
+            <td>
+                <input type="submit" value="Submit Form">
+            </td>
+        </tr>
+
+        <tr>
+            <td>input type="reset"</td>
+            <td>
+                <input type="reset" value="Reset Form">
+            </td>
+        </tr>
+
+        <tr>
+            <td>input type="button"</td>
+            <td>
+                <input type="button" value="Click Me!">
+            </td>
+        </tr>
+
+        <tr>
+            <td>input type="image"</td>
+            <td>
+                <input type="image"
+                       src="star.png"
+                       alt="Star"
+                       width="40"
+                       height="40">
+            </td>
+        </tr>
+
+        <tr>
+            <td>&lt;button&gt; element</td>
+            <td>
+                <button type="button">
+                    🎉 Button Element
+                </button>
+            </td>
+        </tr>
+
+    </table>
+</fieldset>
+
+<br><br>
+
+<input type="submit" value="Submit Registration">
+<input type="reset" value="Reset All">
+    </form>
+  </body>
+</html>
